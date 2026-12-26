@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+chord_predictor/data/*.csv
+chord_predictor/models/*
+chord_predictor.zip
